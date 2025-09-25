@@ -76,8 +76,8 @@ describe('🧪 Testes Básicos - ClipHub', () => {
 
     it('✅ Deve ter palavras-chave importantes', () => {
       render(<Hero />)
-      expect(screen.getByText(/Creators/i)).toBeInTheDocument()
-      expect(screen.getByText(/Editores/i)).toBeInTheDocument()
+      expect(screen.getAllByText(/Creators/i)[0]).toBeInTheDocument()
+      expect(screen.getAllByText(/Editores/i)[0]).toBeInTheDocument()
     })
 
     it('✅ Deve mostrar botões de ação', () => {
